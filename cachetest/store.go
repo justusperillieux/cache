@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	cache "github.com/justusschock/cache"
+	cache "github.com/justusperillieux/cache"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

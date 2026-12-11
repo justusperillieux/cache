@@ -3,7 +3,7 @@ package memcached_test
 import (
 	"testing"
 
-	"github.com/justusschock/cache/backend/memcached"
+	"github.com/justusperillieux/cache/backend/memcached"
 	"github.com/stretchr/testify/assert"
 )
 

@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	cache "github.com/justusschock/cache"
-	coordination "github.com/justusschock/distributed-coordination"
-	"github.com/justusschock/messaging"
+	cache "github.com/justusperillieux/cache"
+	coordination "github.com/justusperillieux/distributed-coordination"
+	"github.com/justusperillieux/messaging"
 	"github.com/stretchr/testify/assert"
 )
 

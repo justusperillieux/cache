@@ -32,7 +32,7 @@ durable system of record.
 ## Installation
 
 ```sh
-go get github.com/justusschock/cache@latest
+go get github.com/justusperillieux/cache@latest
 ```
 
 Requires Go 1.25 or newer. The root package and every backend are one
@@ -50,8 +50,8 @@ import (
 	"fmt"
 	"time"
 
-	cache "github.com/justusschock/cache"
-	"github.com/justusschock/cache/backend/memory"
+	cache "github.com/justusperillieux/cache"
+	"github.com/justusperillieux/cache/backend/memory"
 )
 
 type User struct {
@@ -255,7 +255,7 @@ hashed layouts are separate; always reopen a file with the same choice.
 
 | Package | Purpose |
 | --- | --- |
-| [`github.com/justusschock/cache`](https://pkg.go.dev/github.com/justusschock/cache) | Contracts (`Store`, `Cache`, `Locker`, `InvalidationBus`), `StandardCache`, `LayeredStore`, `PullThroughCache`, codecs and adapters |
+| [`github.com/justusperillieux/cache`](https://pkg.go.dev/github.com/justusperillieux/cache) | Contracts (`Store`, `Cache`, `Locker`, `InvalidationBus`), `StandardCache`, `LayeredStore`, `PullThroughCache`, codecs and adapters |
 | `backend/memory` | Bounded in-process LRU store, locker and invalidation bus |
 | `backend/disk` | Persistent bbolt store with atomic batches and prefix scans |
 | `backend/redis` | Redis store, locker and Pub/Sub invalidation bus |
@@ -340,7 +340,7 @@ Every break is listed in [CHANGELOG.md](CHANGELOG.md) and backed by an ADR.
 
 - [docs/README.md](docs/README.md): requirements (PRD) and architecture
   decision records.
-- [pkg.go.dev](https://pkg.go.dev/github.com/justusschock/cache): API
+- [pkg.go.dev](https://pkg.go.dev/github.com/justusperillieux/cache): API
   reference and examples.
 
 ## Contributing

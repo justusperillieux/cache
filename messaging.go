@@ -5,7 +5,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/justusschock/messaging"
+	"github.com/justusperillieux/messaging"
 )
 
 // Errors returned by NewMessagingInvalidationBus.

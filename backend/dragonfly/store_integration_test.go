@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	cache "github.com/justusschock/cache"
-	"github.com/justusschock/cache/backend/dragonfly"
-	"github.com/justusschock/cache/cachetest"
+	cache "github.com/justusperillieux/cache"
+	"github.com/justusperillieux/cache/backend/dragonfly"
+	"github.com/justusperillieux/cache/cachetest"
 	goredis "github.com/redis/go-redis/v9"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

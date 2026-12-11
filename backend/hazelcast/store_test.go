@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	hazelcastcache "github.com/justusschock/cache/backend/hazelcast"
+	hazelcastcache "github.com/justusperillieux/cache/backend/hazelcast"
 	"github.com/stretchr/testify/assert"
 )
 

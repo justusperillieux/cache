@@ -11,8 +11,8 @@ import (
 	"time"
 
 	"github.com/bradfitz/gomemcache/memcache"
-	cache "github.com/justusschock/cache"
-	"github.com/justusschock/cache/internal/wire"
+	cache "github.com/justusperillieux/cache"
+	"github.com/justusperillieux/cache/internal/wire"
 )
 
 var (

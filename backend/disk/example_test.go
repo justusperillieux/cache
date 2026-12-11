@@ -6,8 +6,8 @@ import (
 	"os"
 	"path/filepath"
 
-	cache "github.com/justusschock/cache"
-	"github.com/justusschock/cache/backend/disk"
+	cache "github.com/justusperillieux/cache"
+	"github.com/justusperillieux/cache/backend/disk"
 )
 
 func ExampleStore_ScanPrefix() {

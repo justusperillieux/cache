@@ -8,9 +8,9 @@ import (
 	"testing"
 
 	"github.com/hazelcast/hazelcast-go-client"
-	cache "github.com/justusschock/cache"
-	hazelcastcache "github.com/justusschock/cache/backend/hazelcast"
-	"github.com/justusschock/cache/cachetest"
+	cache "github.com/justusperillieux/cache"
+	hazelcastcache "github.com/justusperillieux/cache/backend/hazelcast"
+	"github.com/justusperillieux/cache/cachetest"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

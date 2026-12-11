@@ -7,9 +7,9 @@ import (
 	"testing/synctest"
 	"time"
 
-	cache "github.com/justusschock/cache"
-	"github.com/justusschock/messaging"
-	messagingmemory "github.com/justusschock/messaging/memory"
+	cache "github.com/justusperillieux/cache"
+	"github.com/justusperillieux/messaging"
+	messagingmemory "github.com/justusperillieux/messaging/memory"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )
