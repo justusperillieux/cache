@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"math"
 
-	cache "github.com/justusschock/cache"
+	cache "github.com/justusperillieux/cache"
 )
 
 const invalidationHeaderSize = 14

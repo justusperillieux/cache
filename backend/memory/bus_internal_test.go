@@ -5,7 +5,7 @@ import (
 	"testing"
 	"testing/synctest"
 
-	cache "github.com/justusschock/cache"
+	cache "github.com/justusperillieux/cache"
 	"github.com/stretchr/testify/assert"
 )
 

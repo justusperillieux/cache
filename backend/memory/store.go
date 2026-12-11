@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	cache "github.com/justusschock/cache"
+	cache "github.com/justusperillieux/cache"
 )
 
 // ErrInvalidOptions reports Options with a non-positive MaxEntries or

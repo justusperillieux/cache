@@ -10,9 +10,9 @@ import (
 	"testing/synctest"
 	"time"
 
-	cache "github.com/justusschock/cache"
-	"github.com/justusschock/cache/backend/disk"
-	"github.com/justusschock/cache/cachetest"
+	cache "github.com/justusperillieux/cache"
+	"github.com/justusperillieux/cache/backend/disk"
+	"github.com/justusperillieux/cache/cachetest"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	cache "github.com/justusschock/cache"
-	"github.com/justusschock/cache/internal/wire"
+	cache "github.com/justusperillieux/cache"
+	"github.com/justusperillieux/cache/internal/wire"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	valkeyclient "github.com/valkey-io/valkey-go"

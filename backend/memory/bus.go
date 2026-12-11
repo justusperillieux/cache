@@ -5,7 +5,7 @@ import (
 	"errors"
 	"sync"
 
-	cache "github.com/justusschock/cache"
+	cache "github.com/justusperillieux/cache"
 )
 
 // InvalidationBus distributes events between workers in the same process.

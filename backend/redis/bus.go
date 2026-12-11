@@ -6,8 +6,8 @@ import (
 	"errors"
 	"fmt"
 
-	cache "github.com/justusschock/cache"
-	"github.com/justusschock/cache/internal/wire"
+	cache "github.com/justusperillieux/cache"
+	"github.com/justusperillieux/cache/internal/wire"
 	goredis "github.com/redis/go-redis/v9"
 )
 

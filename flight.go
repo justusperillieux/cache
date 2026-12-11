@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/justusschock/concurrency"
+	"github.com/justusperillieux/concurrency"
 )
 
 type loadResult[V any] struct {
